@@ -1,0 +1,93 @@
+MIT License with Health & Fitness Disclaimer
+
+Copyright (c) 2026 FORGE App
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PERMISSION & USE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NO WARRANTY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, ACCURACY OF CALCULATIONS, AND
+NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH
+THE SOFTWARE OR THE USE OR, OTHER DEALINGS IN THE SOFTWARE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+HEALTH, FITNESS & NUTRITION DISCLAIMER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. NOT MEDICAL ADVICE
+   This software is a personal habit-tracking tool only. Nothing in this
+   application — including but not limited to calorie targets, macro
+   calculations, weight goals, exercise targets, or any other output —
+   constitutes medical advice, dietary advice, nutritional counselling,
+   or professional fitness guidance of any kind.
+
+2. ESTIMATES ONLY
+   All calorie, macro, and nutritional figures produced by this software
+   are mathematical estimates derived from generalised population formulas
+   (including but not limited to the Mifflin-St Jeor equation and
+   standard TDEE multipliers). These estimates are known to vary
+   significantly between individuals and may be inaccurate for your body,
+   metabolism, age, health status, or specific circumstances. The creator
+   makes no representation that any figure produced by this software is
+   correct, complete, or suitable for your individual needs.
+
+3. CONSULT A PROFESSIONAL
+   Before making any significant change to your diet, calorie intake,
+   exercise routine, or body weight, you should consult a qualified and
+   registered medical doctor, dietitian, nutritionist, or certified
+   fitness professional. This is especially important if you have or
+   suspect any existing medical condition, eating disorder, metabolic
+   disorder, cardiovascular condition, or any other health concern.
+
+4. USER RESPONSIBILITY
+   By using this software, you acknowledge and agree that:
+   (a) you are solely responsible for all decisions you make regarding
+       your diet, nutrition, exercise, and health;
+   (b) you will not rely on this software as a substitute for professional
+       medical or nutritional advice;
+   (c) the creator of this software bears no responsibility whatsoever for
+       any physical, psychological, financial, or other harm that may arise
+       directly or indirectly from your use of this software or reliance
+       on any figure, target, or output it produces.
+
+5. NO LIABILITY FOR DATA LOSS
+   This software stores all data locally in your browser's storage.
+   The creator is not responsible for any loss of data resulting from
+   browser updates, device changes, clearing of browser storage, or
+   any other cause. Users are advised to export backups regularly using
+   the built-in export feature.
+
+6. BUILT WITH AI ASSISTANCE
+   This software was designed and developed with the assistance of
+   Claude, an AI system by Anthropic. The use of AI assistance does
+   not affect the "AS IS" nature of the software or any of the
+   disclaimers above.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SUMMARY (plain English — not a substitute for the above)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This is a free habit tracker. The calorie numbers are estimates —
+they may not be right for you. Do not use this app to make serious
+health decisions without talking to a doctor or nutritionist first.
+The creator is not responsible for anything that happens as a result
+of using this app. Use it at your own risk.
+
